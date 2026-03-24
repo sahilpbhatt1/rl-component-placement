@@ -8,8 +8,6 @@ Classical EDA approaches to placement include simulated annealing (used in tools
 
 This project frames component placement as a **sequential Markov decision process (MDP)** and trains a **Deep Q-Network (DQN)** agent to learn a placement policy that minimizes estimated wire length and routing congestion. The environment is implemented as a custom [Gymnasium](https://gymnasium.farama.org/) environment with **action masking** to enforce hard placement constraints. The reward function is **multi-objective**, combining an incremental wire length penalty with a congestion term that reflects the spatial density and thermal management considerations present in real hardware design.
 
-This work is motivated by [AsterQuanta](https://asterquanta.com/)'s research agenda on RL-driven semiconductor design, particularly their focus on graph node and edge placement optimization for analog and digital circuit layouts.
-
 ---
 
 ## Problem Formulation as an MDP
