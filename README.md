@@ -42,31 +42,7 @@ LayerNorm is applied after the first two hidden layers to stabilize training on 
 **Replay Buffer**: Circular buffer with capacity 50,000. Training begins after 2,000 warm-up transitions collected under a uniform random policy.
 
 **Optimization**: Adam optimizer, learning rate $3 \times 10^{-4}$, minibatch size 128, discount factor $\gamma = 0.99$, Huber (smooth L1) loss for robustness to reward outliers. Target network hard update every 1,000 steps. Gradient clipping at norm 10.
-
----
-
-## Results
-
-| Method | Mean Wire Length | Std | Mean Episode Reward |
-|---|---|---|---|
-| DQN Agent | — | — | — |
-| Greedy Baseline | — | — | — |
-| Random Baseline | — | — | — |
-
-*Run `python train.py` to populate. Results are averages over 200 evaluation episodes with shared random seeds across all three methods for fair comparison.*
-
-### Learning Curve
-
-![Learning Curve](results/learning_curve.png)
-
-### Wire Length Comparison
-
-![Wire Length Comparison](results/wire_length_comparison.png)
-
-### Placement Example
-
-![Placement Example](results/placement_example.png)
-
+ 
 ---
 
 ## Installation
